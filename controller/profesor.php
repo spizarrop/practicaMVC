@@ -1,5 +1,5 @@
 <?php
-require_once "modelo/Mprofesor.php";
+require_once "model/Mprofesor.php";
 
 class Profesor {
 
@@ -11,14 +11,14 @@ class Profesor {
 
     public function listar() {
         $resultado = $this->modelo->obtenerTodos();
-        require "vista/listar.php";
+        require "view/listar.php";
     }
 
     public function modificar() {
         $idProfesor = $_GET['idProfesor'];
         $fila = $this->modelo->obtenerPorId($idProfesor);
         $nombre = $fila['nombre'];
-        require "vista/modificar.php";
+        require "view/modificar.php";
     }
 
     public function procesarModificar() {
@@ -35,7 +35,7 @@ class Profesor {
         $idProfesor = $_GET['idProfesor'];
         $fila = $this->modelo->obtenerPorId($idProfesor);
         $nombre = $fila['nombre'];
-        require "vista/eliminar.php";
+        require "view/eliminar.php";
     }
 
     public function procesarEliminar() {

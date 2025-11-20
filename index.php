@@ -1,6 +1,6 @@
 <?php
 require_once "config/conexionDB.php";
-require_once "controlador/profesor.php";
+require_once "controller/profesor.php";
 
 $conexion = new mysqli(SERVER, USER, PASS, DB);
 $controller = new Profesor($conexion);
